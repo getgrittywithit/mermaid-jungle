@@ -169,7 +169,7 @@ export default function RepottingTracker() {
                 type="text"
                 value={newEntry.plantName || ''}
                 onChange={(e) => setNewEntry({...newEntry, plantName: e.target.value})}
-                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500"
+                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500 text-gray-900 placeholder-gray-400"
                 placeholder="e.g., Monstera Deliciosa"
               />
             </div>
@@ -179,7 +179,7 @@ export default function RepottingTracker() {
               <select
                 value={newEntry.task}
                 onChange={(e) => setNewEntry({...newEntry, task: e.target.value as 'propagation' | 'repot' | 'treatment'})}
-                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500"
+                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500 text-gray-900"
               >
                 <option value="repot">Repot</option>
                 <option value="propagation">Propagation</option>
@@ -195,7 +195,7 @@ export default function RepottingTracker() {
                     type="number"
                     value={newEntry.quantityStart || ''}
                     onChange={(e) => setNewEntry({...newEntry, quantityStart: parseInt(e.target.value)})}
-                    className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500"
+                    className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500 text-gray-900 placeholder-gray-400"
                     placeholder="How many started"
                   />
                 </div>
@@ -205,7 +205,7 @@ export default function RepottingTracker() {
                     type="number"
                     value={newEntry.quantityFinished || ''}
                     onChange={(e) => setNewEntry({...newEntry, quantityFinished: parseInt(e.target.value)})}
-                    className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500"
+                    className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500 text-gray-900 placeholder-gray-400"
                     placeholder="How many successful"
                   />
                 </div>
@@ -217,7 +217,7 @@ export default function RepottingTracker() {
               <select
                 value={newEntry.soilType || ''}
                 onChange={(e) => setNewEntry({...newEntry, soilType: e.target.value})}
-                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500"
+                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500 text-gray-900"
               >
                 <option value="">Select soil type...</option>
                 <option value="Aroid Mix">Aroid Mix</option>
@@ -233,7 +233,7 @@ export default function RepottingTracker() {
               <select
                 value={newEntry.potType || ''}
                 onChange={(e) => setNewEntry({...newEntry, potType: e.target.value})}
-                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500"
+                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500 text-gray-900"
               >
                 <option value="">Select pot type...</option>
                 <option value="Terra Cotta">Terra Cotta</option>
@@ -251,7 +251,7 @@ export default function RepottingTracker() {
                 type="text"
                 value={newEntry.potSize || ''}
                 onChange={(e) => setNewEntry({...newEntry, potSize: e.target.value})}
-                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500"
+                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500 text-gray-900 placeholder-gray-400"
                 placeholder="e.g., 6 inch, 4 inch"
               />
             </div>
@@ -262,7 +262,7 @@ export default function RepottingTracker() {
                 type="date"
                 value={newEntry.date || ''}
                 onChange={(e) => setNewEntry({...newEntry, date: e.target.value})}
-                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500"
+                className="w-full p-2 border border-teal-200 rounded-md focus:outline-none focus:ring-2 focus:ring-teal-500 text-gray-900"
               />
             </div>
           </div>
@@ -299,7 +299,7 @@ export default function RepottingTracker() {
                         type="text"
                         value={entry.plantName}
                         onChange={(e) => updateEntry(entry.id, 'plantName', e.target.value)}
-                        className="w-full bg-transparent border-none focus:outline-none focus:ring-1 focus:ring-teal-300 rounded px-1 text-gray-900"
+                        className="w-full bg-transparent border-none focus:outline-none focus:ring-1 focus:ring-teal-300 rounded px-1 text-gray-900 placeholder-gray-400"
                       />
                     </td>
                     <td className="px-4 py-3">
@@ -328,7 +328,7 @@ export default function RepottingTracker() {
                         type="text"
                         value={entry.soilType}
                         onChange={(e) => updateEntry(entry.id, 'soilType', e.target.value)}
-                        className="w-full bg-transparent border-none focus:outline-none focus:ring-1 focus:ring-teal-300 rounded px-1 text-gray-900"
+                        className="w-full bg-transparent border-none focus:outline-none focus:ring-1 focus:ring-teal-300 rounded px-1 text-gray-900 placeholder-gray-400"
                       />
                     </td>
                     <td className="px-4 py-3">
@@ -336,7 +336,7 @@ export default function RepottingTracker() {
                         type="text"
                         value={entry.potType}
                         onChange={(e) => updateEntry(entry.id, 'potType', e.target.value)}
-                        className="w-full bg-transparent border-none focus:outline-none focus:ring-1 focus:ring-teal-300 rounded px-1 text-gray-900"
+                        className="w-full bg-transparent border-none focus:outline-none focus:ring-1 focus:ring-teal-300 rounded px-1 text-gray-900 placeholder-gray-400"
                       />
                     </td>
                     <td className="px-4 py-3">
@@ -344,7 +344,7 @@ export default function RepottingTracker() {
                         type="text"
                         value={entry.potSize}
                         onChange={(e) => updateEntry(entry.id, 'potSize', e.target.value)}
-                        className="w-full bg-transparent border-none focus:outline-none focus:ring-1 focus:ring-teal-300 rounded px-1 text-gray-900"
+                        className="w-full bg-transparent border-none focus:outline-none focus:ring-1 focus:ring-teal-300 rounded px-1 text-gray-900 placeholder-gray-400"
                       />
                     </td>
                     <td className="px-4 py-3">
